@@ -1,13 +1,8 @@
 from playwright.sync_api import Page, expect
 
-def test_calorie_calculator_basic(page: Page):
     # 1. Открываем сайт
-    page.goto("https://all-practice.netlify.app/tasks/calorie_calculator/calorie_calculator")
+def test_calorie_calculator_basic(page: Page, calc_main):
     
-    # --- СТАВИМ ПАУЗУ ЗДЕСЬ ---
-    page.pause() 
-    # После того как вы нажмете "Resume" в инспекторе, тест пойдет дальше
-
     # 2. Вводим вес
     page.locator("#weightInput").fill("70")
 
