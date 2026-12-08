@@ -8,3 +8,7 @@ def setup_main_page(page: Page):
 @pytest.fixture
 def calc_main(page: Page):
     page.goto("https://all-practice.netlify.app/tasks/calorie_calculator/calorie_calculator")
+
+@pytest.fixture
+def litres_main(page: Page):
+    page.goto("https://www.litres.ru/")
